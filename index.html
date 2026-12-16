@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sanjeevani Medical &amp; Clinic · Medical stores and doctor clinics in Prayagraj</title>
-<meta name="description" content="Sanjeevani Medical & Clinic: 8 medical stores across Prayagraj, most with a doctor's clinic. Genuine medicines, home delivery, doctor consultation and free BP & sugar check. Call or WhatsApp.">
-<meta property="og:title" content="Sanjeevani Medical & Clinic">
-<meta property="og:description" content="Medical stores and doctor clinics near you in Prayagraj. Call, WhatsApp or book a doctor.">
+<title>Rekha Medical Store &amp; Rekha Health Care Centre · Jhunsi, Prayagraj</title>
+<meta name="description" content="Rekha Medical Store: English, Ayurvedic and general medicines at fair prices. 3 stores in Jhunsi and nearby, Prayagraj, and Rekha Health Care Centre with Dr. A. K. Giri, 5 to 8 PM. Call 7800974053.">
+<meta property="og:title" content="Rekha Medical Store">
+<meta property="og:description" content="Rekha Medical Store and Rekha Health Care Centre, Jhunsi, Prayagraj. Call, WhatsApp or book a doctor.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0B6E5B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B6E5B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='%23fff'/%3E%3C/svg%3E">
@@ -105,7 +105,7 @@ button{font:inherit}
 @keyframes rise{from{opacity:0;transform:translateY(40px) rotate(4deg)}}
 .hindi{font:600 19px/1.5 Outfit,sans-serif;color:var(--brand)}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
-.hero-stats{display:grid;grid-template-columns:repeat(4,auto);gap:10px 32px;justify-content:start;margin-top:8px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,auto);gap:10px 32px;justify-content:start;margin-top:8px}
 .hero-stats b{display:block;font:800 30px/1.1 Outfit,sans-serif;color:var(--deep)}
 .hero-stats span{font-size:13.5px;color:var(--muted)}
 .ecg{position:absolute;left:0;right:0;bottom:6px;height:80px;width:100%;opacity:.45;z-index:0}
@@ -173,12 +173,23 @@ button{font:inherit}
 .chip:hover{transform:translateY(-2px)}
 .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
 .chip b{display:inline-block;min-width:22px;margin-left:4px;padding:0 6px;border-radius:999px;background:rgba(0,0,0,.07);font-size:12px}
+.chip[hidden]{display:none}
 .chip[aria-pressed="true"] b{background:rgba(255,255,255,.2)}
 .count{font-size:14px;color:var(--muted);margin-bottom:16px}
 .stores{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .store{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:16px;transition:transform .45s var(--ease),box-shadow .45s,opacity .45s;animation:pop .6s var(--ease) backwards;animation-delay:calc(var(--i,0) * 70ms)}
 .store:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(6,48,42,.1)}
 @keyframes pop{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.store-photo{display:block;margin:-26px -26px 0;aspect-ratio:16/9;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:var(--bg);position:relative}
+.store-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
+.store:hover .store-photo img{transform:scale(1.04)}
+.store-photo .zoom{position:absolute;right:12px;bottom:12px;background:rgba(6,48,42,.72);color:#fff;font:600 12px Manrope,sans-serif;padding:5px 10px;border-radius:999px;opacity:0;transition:opacity .3s}
+.store-photo:hover .zoom,.store-photo:focus-visible .zoom{opacity:1}
+.signboard{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,#F2742B,#E0571A)}
+.signboard .sb-main{display:flex;align-items:center;justify-content:center;gap:14px;flex:1;padding:0 18px;color:#fff;font:800 clamp(24px,3.4vw,34px)/1.1 Outfit,sans-serif;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.signboard .sb-cross{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.signboard .sb-sub{background:#fff6;color:#5A2200;text-align:center;font:600 14px Manrope,sans-serif;padding:6px 12px}
+.signboard .sb-strip{background:#1F3B8F;color:#fff;text-align:center;font:600 14px/1.3 Manrope,sans-serif;padding:9px 12px}
 .store-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
 .store h3{font-size:22px;font-weight:700;line-height:1.2}
 .store h3 small{display:block;font:500 13px Manrope,sans-serif;color:var(--muted);margin-top:2px}
@@ -196,8 +207,13 @@ button{font:inherit}
 .docs{border-top:1px dashed var(--line);padding-top:14px;display:grid;gap:10px}
 .doc{display:flex;gap:12px;align-items:center}
 .avatar{flex:none;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:700 14px Outfit,sans-serif;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.doc .avatar{color:#fff}
+.open-dot[hidden]{display:none}
 .doc b{display:block;font:600 15px/1.3 Outfit,sans-serif}
 .doc span{font-size:13px;color:var(--muted)}
+.clinic-name{font:700 14px/1.4 Outfit,sans-serif;color:#2952CC}
+.clinic-name span{font-weight:600;color:var(--muted)}
+.status.unknown{background:var(--bg);color:var(--muted)}
 .no-clinic{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px}
 .store-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:auto}
 .store-actions a,.store-actions button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;border-radius:12px;border:0;background:var(--bg);font:600 12.5px Outfit,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s;color:var(--ink)}
@@ -399,8 +415,8 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
 
 <div class="topbar">
   <div class="wrap">
-    <span class="live"><i></i><span><b data-site="storeCount">8</b> stores in <span data-site="city">Prayagraj</span> · <b data-site="clinicCount">6</b> with doctor's clinic</span></span>
-    <span><span class="hide-sm">Home delivery of medicines · </span><a data-call href="#"><b>Call <span data-site="phone"></span></b></a></span>
+    <span class="live"><i></i><span><b data-site="storeCount">3</b> stores in Jhunsi &amp; nearby · <b data-site="clinicCount">1</b> doctor's clinic</span></span>
+    <span><span class="hide-sm">English, Ayurvedic &amp; general medicines · </span><a data-call href="#"><b>Call <span data-site="phone"></span></b></a></span>
   </div>
 </div>
 
@@ -408,7 +424,7 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
   <div class="wrap">
     <a class="brand" href="#top">
       <span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#fff"/></svg></span>
-      <span><strong data-site="name">Sanjeevani Medical &amp; Clinic</strong><small data-site="tagline"></small></span>
+      <span><strong data-site="name">Rekha Medical Store</strong><small data-site="tagline"></small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="#services">Services</a>
@@ -437,35 +453,34 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
     <div class="hero-copy">
       <span class="eyebrow in">✚ Medical store + Doctor's clinic</span>
       <h1><span class="w">Medicines</span> <span class="w" style="animation-delay:.08s">and</span> <span class="w" style="animation-delay:.16s">doctors,</span> <span class="w grad" style="animation-delay:.24s">right</span> <span class="w grad" style="animation-delay:.32s">next</span> <span class="w grad" style="animation-delay:.4s">door</span></h1>
-      <p class="hindi in d2" lang="hi">दवाइयाँ भी, डॉक्टर भी — आपके घर के पास</p>
-      <p class="lead in d2">Genuine medicines at fair prices, a doctor's clinic in most of our stores, and free BP &amp; sugar checks. Visit, call or just send your prescription on WhatsApp.</p>
+      <p class="hindi in d2" lang="hi">रेखा मेडिकल स्टोर — अंग्रेजी, आयुर्वेदिक एवं जनरल दवाएं उचित मूल्य पर</p>
+      <p class="lead in d2">English, Ayurvedic and general medicines at fair prices, and Rekha Health Care Centre with Dr. A. K. Giri every evening, 5 to 8 PM. Visit, call or just send your prescription on WhatsApp.</p>
       <div class="actions in d3">
         <a class="btn btn-brand" href="#stores"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Find nearest store</a>
         <a class="btn btn-coral" href="#book" data-type="doctor"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a doctor</a>
         <a class="btn btn-wa" data-wa="Hello, I want to order medicines. I am sending my prescription." href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>WhatsApp</a>
       </div>
       <div class="hero-stats in d4">
-        <span><b data-count data-site="storeCount">8</b><span>Medical stores</span></span>
-        <span><b data-count data-site="clinicCount">6</b><span>Doctor's clinics</span></span>
-        <span><b data-count data-site="doctorCount">10</b><span>Doctors</span></span>
-        <span><b data-count data-site="years" data-suffix="+">15+</b><span>Years of trust</span></span>
+        <span><b data-count data-site="storeCount">3</b><span>Medical stores</span></span>
+        <span><b data-count data-site="clinicCount">1</b><span>Doctor's clinic</span></span>
+        <span><b>5–8 PM</b><span>Clinic timings</span></span>
       </div>
     </div>
 
     <div class="visual in d2" aria-hidden="true">
       <div class="blob"></div>
       <svg class="big-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#fff"/></svg>
-      <div class="fcard f1"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v11H3z"/><path d="M9 20v-6h6v6"/></svg></span><span><b id="hero-store">Civil Lines store</b><span class="open-dot"></span><span id="hero-store-status">Open now</span></span></div>
-      <div class="fcard f2"><span class="ic" id="hero-doc-ini">AS</span><span><b id="hero-doc">Dr. Anil Srivastava</b><span id="hero-doc-time">Today · 6:00 – 9:00 PM</span></span></div>
-      <div class="fcard f3"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Prescription received</b>Medicines ready in 20 min</span></div>
+      <div class="fcard f1"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v11H3z"/><path d="M9 20v-6h6v6"/></svg></span><span><b id="hero-store">Rekha Medical Store</b><span class="open-dot" id="hero-store-dot"></span><span id="hero-store-status">Open now</span></span></div>
+      <div class="fcard f2"><span class="ic" id="hero-doc-ini">AK</span><span><b id="hero-doc">Dr. A. K. Giri</b><span id="hero-doc-time">Evening · 5:00 – 8:00 PM</span></span></div>
+      <div class="fcard f3"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Prescription received</b>Medicines kept ready</span></div>
     </div>
   </div>
 </section>
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Genuine medicines</span><span>Doctor's clinic</span><span>Free BP &amp; sugar check</span><span>Home delivery</span><span>Up to 20% off on generics</span><span>Prescription on WhatsApp</span><span>Lab test sample collection</span>
-    <span>Genuine medicines</span><span>Doctor's clinic</span><span>Free BP &amp; sugar check</span><span>Home delivery</span><span>Up to 20% off on generics</span><span>Prescription on WhatsApp</span><span>Lab test sample collection</span>
+    <span>English medicines</span><span>Ayurvedic medicines</span><span>General medicines</span><span>Fair prices</span><span>Rekha Health Care Centre</span><span>Doctor 5–8 PM</span><span>Prescription on WhatsApp</span>
+    <span>English medicines</span><span>Ayurvedic medicines</span><span>General medicines</span><span>Fair prices</span><span>Rekha Health Care Centre</span><span>Doctor 5–8 PM</span><span>Prescription on WhatsApp</span>
   </div>
 </div>
 
@@ -474,44 +489,45 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
     <div class="head center rv">
       <span class="eyebrow">Our services</span>
       <h2 class="h2">Everything for your health, <em>under one roof</em></h2>
-      <p class="lead">From everyday medicines to a doctor's advice, our stores take care of the whole family.</p>
+      <p class="lead">From everyday medicines to a doctor's advice, Rekha Medical Store takes care of the whole family.</p>
     </div>
     <div class="services">
       <article class="service feature rv tilt" style="--d:0">
         <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="8" width="20" height="8" rx="4"/><path d="M12 8v8"/></svg></span>
-        <h3>All medicines, genuine &amp; fresh</h3>
-        <p>All brands and generic medicines, stored right and checked for expiry. Up to 20% off on generics.</p>
+        <h3>English, Ayurvedic &amp; general medicines</h3>
+        <p lang="hi">हमारे यहाँ अंग्रेजी, आयुर्वेदिक एवं जनरल दवाएं उचित मूल्य पर प्राप्त करें।</p>
+        <p>All kinds of medicines at fair prices, at all three of our stores.</p>
         <a class="more" href="#book" data-type="medicine">Order medicines</a>
       </article>
       <article class="service rv tilt" style="--d:1">
         <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v6a5 5 0 0 0 10 0V3"/><path d="M10 14v2a5 5 0 0 0 10 0v-3"/><circle cx="20" cy="11" r="2"/></svg></span>
-        <h3>Doctor's clinic</h3>
-        <p>Physicians and specialists sit at most of our stores. Consult, get a prescription and buy medicines in one visit.</p>
+        <h3>Rekha Health Care Centre</h3>
+        <p>Dr. A. K. Giri (D.P.T., B.A.M.S.) sees patients from 5 to 8 PM at our Ustapur Mahmudabad store. Consult and buy medicines in one visit.</p>
         <a class="more" href="#clinic">See doctors</a>
       </article>
       <article class="service rv tilt" style="--d:2">
-        <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 17V7h12v10"/><path d="M14 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
-        <h3>Home delivery</h3>
-        <p>Send your prescription on WhatsApp. We deliver from the nearest store, usually within an hour.</p>
+        <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <h3>Order on WhatsApp</h3>
+        <p>Send a photo of your prescription on WhatsApp. We confirm the price and keep your medicines ready.</p>
         <a class="more" href="#prescription">How it works</a>
       </article>
       <article class="service rv tilt" style="--d:0">
         <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
-        <h3>Free BP &amp; sugar check</h3>
-        <p>Walk in any time the store is open. A quick check by trained staff, no charge.</p>
+        <h3>Emergency guidance</h3>
+        <p>Our patron Anurag Giri is a trained EMT (Emergency Medical Technician). Call us when you need help.</p>
         <a class="more" href="#stores">Find a store</a>
-      </article>
-      <article class="service rv tilt" style="--d:1">
-        <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4 19a1 1 0 0 0 .9 1.5h14.2A1 1 0 0 0 20 19l-6-10V3"/><path d="M7 15h10"/></svg></span>
-        <h3>Lab tests</h3>
-        <p>Blood and urine sample collection at the store or at home, with reports on WhatsApp.</p>
-        <a class="more" href="#book" data-type="checkup">Book a test</a>
       </article>
       <article class="service rv tilt" style="--d:2">
         <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
         <h3>Monthly medicine refill</h3>
         <p>For BP, diabetes or thyroid medicines: we remind you and keep your monthly pack ready.</p>
         <a class="more" href="#book" data-type="medicine">Set up a refill</a>
+      </article>
+      <article class="service rv tilt" style="--d:2">
+        <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+        <h3>3 stores near you</h3>
+        <p>Ustapur Mahmudabad (Chhatnag), Nibi Kala Chauraha and Milan Chauraha, Jhunsi.</p>
+        <a class="more" href="#stores">See all stores</a>
       </article>
     </div>
   </div>
@@ -522,12 +538,12 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
     <div class="head rv">
       <span class="eyebrow">Our stores</span>
       <h2 class="h2">Find a store <em>near you</em></h2>
-      <p class="lead">Every store keeps the full range of medicines. Most also have a doctor's clinic. Call or WhatsApp a store directly.</p>
+      <p class="lead">Every store keeps English, Ayurvedic and general medicines. The Ustapur Mahmudabad store also has Rekha Health Care Centre. Call or WhatsApp a store directly.</p>
     </div>
     <div class="store-tools rv">
       <label class="search">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-        <input id="store-search" type="search" placeholder="Search your area, e.g. Katra" aria-label="Search stores by area">
+        <input id="store-search" type="search" placeholder="Search your area, e.g. Jhunsi" aria-label="Search stores by area">
       </label>
       <div class="chips" role="group" aria-label="Filter stores">
         <button class="chip" type="button" data-f="all" aria-pressed="true">All <b data-n="all"></b></button>
@@ -547,13 +563,13 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
       <div class="head rv-l" style="margin:0">
         <span class="eyebrow">Doctor's clinic</span>
         <h2 class="h2">See a doctor, <em>then pick up medicines</em> at the same place</h2>
-        <p class="lead">Our clinics are inside the stores, so you do not have to go anywhere else after the consultation.</p>
+        <p class="lead">Rekha Health Care Centre is at our Ustapur Mahmudabad store in Chhatnag, Jhunsi, so you do not have to go anywhere else after the consultation.</p>
       </div>
       <div class="clinic-points rv-r">
-        <div>Qualified MBBS &amp; specialist doctors</div>
-        <div>Book on WhatsApp, skip the wait</div>
-        <div>Free BP &amp; sugar check before you see the doctor</div>
-        <div>Medicines at the counter right outside</div>
+        <div>Dr. A. K. Giri · D.P.T., B.A.M.S. (RAC, Lucknow)</div>
+        <div>Clinic timings: 5 PM to 8 PM (सायं 5 बजे से रात्रि 8 बजे तक)</div>
+        <div>Patron: Anurag Giri · D.P.T., C.M.S., E.D., EMT</div>
+        <div>Book on WhatsApp or call 7800974053</div>
       </div>
     </div>
     <div class="doctors" id="doctor-list"></div>
@@ -568,20 +584,20 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
       <div class="rx-steps" id="rx-steps">
         <div class="rx-step"><span class="n">1</span><span><b>Click a photo of the prescription</b><span>Or simply type the medicine names.</span></span></div>
         <div class="rx-step"><span class="n">2</span><span><b>Send it on WhatsApp</b><span>To the main number or to your nearest store.</span></span></div>
-        <div class="rx-step"><span class="n">3</span><span><b>We confirm the price</b><span>And tell you if any medicine has a cheaper generic.</span></span></div>
-        <div class="rx-step"><span class="n">4</span><span><b>Pick up or get it delivered</b><span>Pay on delivery by cash or UPI.</span></span></div>
+        <div class="rx-step"><span class="n">3</span><span><b>We confirm the price</b><span>And tell you when your medicines are ready.</span></span></div>
+        <div class="rx-step"><span class="n">4</span><span><b>Pick up from the store</b><span>Collect from the store, pay by cash or UPI.</span></span></div>
       </div>
       <a class="btn btn-wa" data-wa="Hello, I want to order medicines. Sending my prescription photo." href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Send prescription on WhatsApp</a>
     </div>
     <div class="phone rv-r" aria-hidden="true">
       <div class="screen">
-        <div class="chat-head"><span class="avatar"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="currentColor"/></svg></span><span><b data-site="short">Sanjeevani</b><small>online</small></span></div>
+        <div class="chat-head"><span class="avatar"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="currentColor"/></svg></span><span><b data-site="short">Rekha Medical</b><small>online</small></span></div>
         <div class="chat" id="chat">
           <div class="msg me">Hello, please send these medicines 🙏<small>10:02</small></div>
           <div class="msg me rx-img"><div class="paper"></div><small>10:02</small></div>
           <div class="typing"><i></i><i></i><i></i></div>
-          <div class="msg them">Got it! All 4 medicines are in stock. Total ₹642 (₹96 saved with generics) ✅<small>10:04</small></div>
-          <div class="msg them">Delivery by 11:00 AM. Pay cash or UPI on delivery 🛵<small>10:04</small></div>
+          <div class="msg them">Got it! All 4 medicines are in stock. Total ₹642 ✅<small>10:04</small></div>
+          <div class="msg them">Ready at the store in 30 min. Pay cash or UPI 🙏<small>10:04</small></div>
         </div>
       </div>
     </div>
@@ -614,7 +630,7 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
         <label class="field full" id="f-doctor-wrap">Doctor<select name="doctor" id="f-doctor"></select></label>
         <label class="field" id="f-date-wrap">Preferred day<input name="date" type="date" id="f-date"></label>
         <label class="field" id="f-time-wrap">Time<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
-        <label class="field full" id="f-delivery-wrap" hidden>Pickup or delivery<select name="delivery" id="f-delivery"><option>Home delivery</option><option>I will pick up from the store</option></select></label>
+        <label class="field full" id="f-delivery-wrap" hidden>Pickup or delivery<select name="delivery" id="f-delivery"><option>I will pick up from the store</option><option>Please ask about home delivery</option></select></label>
         <label class="field full"><span id="f-msg-label">Problem / symptoms (optional)</span><textarea name="message" id="f-msg"></textarea></label>
       </div>
       <div class="form-actions">
@@ -626,29 +642,15 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="head center rv">
-      <span class="eyebrow">What families say</span>
-      <h2 class="h2">Trusted by <em>50,000+ families</em></h2>
-    </div>
-    <div class="reviews">
-      <figure class="review rv" style="--d:0"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>“Saw the doctor at the Katra store and got all medicines at the counter outside. No running around with a sick child.”</blockquote><figcaption><span class="avatar">PS</span><span><b>Priya Shukla</b>Katra</span></figcaption></figure>
-      <figure class="review rv" style="--d:1"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>“I send my father's prescription on WhatsApp every month and the medicines reach home the same day. Generics save us a lot.”</blockquote><figcaption><span class="avatar">RK</span><span><b>Rahul Kesarwani</b>Civil Lines</span></figcaption></figure>
-      <figure class="review rv" style="--d:2"><div class="stars" aria-label="5 out of 5">★★★★★</div><blockquote>“The Civil Lines store is open all night. Got medicines at 2 AM when my mother had a fever. Very grateful.”</blockquote><figcaption><span class="avatar">AM</span><span><b>Ankit Maurya</b>George Town</span></figcaption></figure>
-    </div>
-  </div>
-</section>
-
 <section class="section bg" id="faq">
   <div class="wrap">
     <div class="head center rv"><span class="eyebrow">FAQ</span><h2 class="h2">Questions people ask</h2></div>
     <div class="faq">
-      <details class="rv"><summary>Do all stores have a doctor's clinic?</summary><p>Most of them do. Use the “With clinic” filter in Our Stores to see which ones, along with each doctor's days and timings.</p></details>
+      <details class="rv"><summary>Which store has the doctor's clinic?</summary><p>Rekha Health Care Centre is at our Ustapur Mahmudabad store (Chhatnag, Jhunsi). Dr. A. K. Giri sees patients there from 5 PM to 8 PM.</p></details>
       <details class="rv"><summary>How do I book a doctor?</summary><p>Fill the booking form and pick the store and doctor. It opens WhatsApp with your details; the store confirms your time. You can also call the store directly.</p></details>
-      <details class="rv"><summary>Do you deliver medicines at home?</summary><p>Yes, from the stores marked “Home delivery”. Send the prescription on WhatsApp and pay by cash or UPI on delivery.</p></details>
-      <details class="rv"><summary>Is any store open at night?</summary><p>Our Civil Lines store is open 24 hours, every day. Other stores' timings are shown on their cards, with a live “Open now” status.</p></details>
-      <details class="rv"><summary>Are generic medicines safe?</summary><p>Yes. Generic medicines have the same salt and strength as the branded ones and are approved for sale. Our pharmacist will tell you the options and the saving.</p></details>
+      <details class="rv"><summary>Can I order medicines on WhatsApp?</summary><p>Yes. Send the prescription photo or the medicine names on WhatsApp to 7800974053. We confirm the price and keep the medicines ready at the store.</p></details>
+      <details class="rv"><summary>Do you keep Ayurvedic medicines?</summary><p>Yes. Our stores keep English (allopathic), Ayurvedic and general medicines at fair prices.</p></details>
+      <details class="rv"><summary>Are generic medicines safe?</summary><p>Yes. Generic medicines have the same salt and strength as the branded ones and are approved for sale. Ask at the counter and we will tell you the options.</p></details>
     </div>
   </div>
 </section>
@@ -659,8 +661,8 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
   <div class="wrap foot">
     <div>
       <a class="brand" href="#top"><span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#fff"/></svg></span><span><strong data-site="name"></strong><small data-site="tagline"></small></span></a>
-      <p>Medical stores and doctor's clinics across <span data-site="city"></span>, serving families since <span data-site="since"></span>.</p>
-      <p><a data-call href="#" style="text-decoration:none">📞 <span data-site="phone"></span></a><br><a data-wa="Hello, I have a question." href="#" target="_blank" rel="noopener" style="text-decoration:none">💬 WhatsApp us</a><br><a id="mail" href="#" style="text-decoration:none">✉️ <span data-site="email"></span></a></p>
+      <p>Rekha Medical Store and Rekha Health Care Centre: medicines and a doctor's clinic in Jhunsi and nearby, <span data-site="city"></span>.</p>
+      <p><a data-call href="#" style="text-decoration:none">📞 <span data-site="phone"></span></a><br><a data-wa="Hello, I have a question." href="#" target="_blank" rel="noopener" style="text-decoration:none">💬 WhatsApp us</a><span id="mail-wrap"><br><a id="mail" href="#" style="text-decoration:none">✉️ <span data-site="email"></span></a></span></p>
     </div>
     <div>
       <h4>All stores · tap to call</h4>
@@ -702,7 +704,6 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
     storeCount: STORES.length,
     clinicCount: clinics.length,
     doctorCount: doctors.length,
-    years: new Date().getFullYear() - SITE.since,
   };
   $$('[data-site]').forEach((el) => {
     const v = values[el.dataset.site];
@@ -710,19 +711,22 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
   });
   $$('[data-call]').forEach((a) => { a.href = tel(SITE.phone); });
   $$('[data-wa]').forEach((a) => { a.href = wa(SITE.whatsapp, a.dataset.wa); });
-  $('#mail').href = 'mailto:' + SITE.email;
+  if (SITE.email) $('#mail').href = 'mailto:' + SITE.email; else $('#mail-wrap').remove();
   $$('[data-year]').forEach((y) => { y.textContent = new Date().getFullYear(); });
 
   // ---- Open now? ----
   const mins = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
   const fmt = (hhmm) => { let [h, m] = hhmm.split(':').map(Number); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + ':' + String(m).padStart(2, '0') + ' ' + ap; };
   const isOpen = (s) => {
+    if (!s.hours) return false;
     if (s.hours === '24x7') return true;
     const now = new Date(), t = now.getHours() * 60 + now.getMinutes();
     const o = mins(s.hours[0]), c = mins(s.hours[1]);
     return c > o ? t >= o && t < c : t >= o || t < c;
   };
-  const hoursText = (s) => (s.hours === '24x7' ? 'Open 24 hours, every day' : fmt(s.hours[0]) + ' – ' + fmt(s.hours[1]) + ', every day');
+  const hoursText = (s) => (!s.hours ? 'Store timings: please call before you visit' : s.hours === '24x7' ? 'Open 24 hours, every day' : fmt(s.hours[0]) + ' – ' + fmt(s.hours[1]) + ', every day');
+  const when = (d) => [d.days, d.time].filter(Boolean).join(', ');
+  const statusBadge = (s) => (!s.hours ? '<span class="status unknown">Call for timings</span>' : isOpen(s) ? '<span class="status open">Open now</span>' : '<span class="status closed">Closed now</span>');
 
   // ---- Store cards ----
   const icon = {
@@ -734,17 +738,24 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
     book: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
   };
   const storeCard = (s, i) => {
-    const open = isOpen(s);
     const tags = [
       s.clinic ? '<span class="tag clinic">✚ Doctor\'s clinic</span>' : '<span class="tag">Medical store</span>',
       s.hours === '24x7' ? '<span class="tag h24">24×7</span>' : '',
       s.delivery ? '<span class="tag del">Home delivery</span>' : '',
     ].join('');
     const docs = s.clinic
-      ? '<div class="docs">' + s.clinic.doctors.map((d) => `<div class="doc"><span class="avatar">${esc(initials(d.name))}</span><span><b>${esc(d.name)}</b><span>${esc(d.speciality)} · ${esc(d.days)}, ${esc(d.time)}</span></span></div>`).join('') + '</div>'
+      ? '<div class="docs">'
+        + (s.clinic.name ? `<div class="clinic-name">✚ ${esc(s.clinic.name)}${s.clinic.nameHi ? ` <span lang="hi">· ${esc(s.clinic.nameHi)}</span>` : ''}</div>` : '')
+        + s.clinic.doctors.map((d) => `<div class="doc"><span class="avatar">${esc(initials(d.name))}</span><span><b>${esc(d.name)}</b><span>${esc(d.speciality)} · ${esc(when(d))}</span></span></div>`).join('')
+        + (s.clinic.staff || []).map((p) => `<div class="doc"><span class="avatar">${esc(initials(p.name))}</span><span><b>${esc(p.name)}</b><span>${esc(p.role)}</span></span></div>`).join('')
+        + '</div>'
       : '<p class="no-clinic">Medicines only at this store. For a doctor, see the nearest store with a clinic.</p>';
+    const photo = s.photo
+      ? `<a class="store-photo" href="${esc(s.photo)}" target="_blank" rel="noopener" aria-label="Open photo of the ${esc(s.name)} store"><img src="${esc(s.photo)}" alt="${esc(SITE.name)}, ${esc(s.name)}: shop front with signboard" loading="lazy" width="862" height="548"><span class="zoom">View photo</span></a>`
+      : `<div class="store-photo signboard" role="img" aria-label="${esc(SITE.name)}, ${esc(s.name)}"><div class="sb-main" lang="hi"><span class="sb-cross"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#E0571A"/></svg></span>${esc(SITE.nameHi || SITE.name)}</div><div class="sb-sub" lang="hi">अंग्रेजी, आयुर्वेदिक एवं जनरल दवाएं</div><div class="sb-strip" lang="hi">${esc(s.areaHi || s.name)} · ${esc(SITE.phone)}</div></div>`;
     return `<article class="store" style="--i:${i}">
-      <div class="store-top"><h3>${esc(s.name)}<small>${esc(SITE.short)} · ${esc(SITE.city)}</small></h3><span class="status ${open ? 'open' : 'closed'}">${open ? 'Open now' : 'Closed now'}</span></div>
+      ${photo}
+      <div class="store-top"><h3>${esc(s.name)}<small>${esc(SITE.short)} · ${esc(SITE.city)}</small></h3>${statusBadge(s)}</div>
       <div class="addr">${icon.pin}<span>${esc(s.address)}</span></div>
       <div class="addr">${icon.clock}<span>${esc(hoursText(s))}</span></div>
       <div class="tags">${tags}</div>
@@ -766,7 +777,11 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
     const shown = STORES.filter((s) => matches(s, filter) && (!q || (s.name + ' ' + s.address).toLowerCase().includes(q)));
     list.innerHTML = shown.length ? shown.map(storeCard).join('') : `<div class="empty">No store found${q ? ' for “' + esc(query) + '”' : ''}. Call us on <a href="${tel(SITE.phone)}">${esc(SITE.phone)}</a> and we will help.</div>`;
     $('#store-count').textContent = 'Showing ' + shown.length + ' of ' + STORES.length + ' stores';
-    $$('[data-n]').forEach((b) => { b.textContent = STORES.filter((s) => matches(s, b.dataset.n)).length; });
+    $$('[data-n]').forEach((b) => {
+      const n = STORES.filter((s) => matches(s, b.dataset.n)).length;
+      b.textContent = n;
+      b.closest('.chip').hidden = !n && b.dataset.n !== filter; // hide filters that match no store
+    });
   };
   $$('.chip').forEach((c) => c.addEventListener('click', () => {
     filter = c.dataset.f;
@@ -780,15 +795,16 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
   // ---- Doctors ----
   $('#doctor-list').innerHTML = doctors.map((d, i) => `<article class="doctor rv" style="--d:${i % 3}">
     <div class="top"><span class="avatar">${esc(initials(d.name))}</span><div><h3>${esc(d.name)}</h3><span class="spec">${esc(d.speciality)}</span></div></div>
-    <div class="when"><span>${icon.pin} ${esc(d.store.name)} store</span><span>${icon.clock} ${esc(d.days)} · ${esc(d.time)}</span></div>
+    <div class="when"><span>${icon.pin} ${esc(d.store.name)} store</span><span>${icon.clock} ${esc(when(d))}</span></div>
     <button class="btn btn-brand btn-sm" type="button" data-book="${esc(d.store.id)}" data-doc="${esc(d.name)}">Book appointment</button>
   </article>`).join('');
 
   // Hero cards show a real store and doctor
   const first = STORES.find(isOpen) || STORES[0];
-  $('#hero-store').textContent = first.name + ' store';
-  $('#hero-store-status').textContent = isOpen(first) ? 'Open now' : 'Opens ' + fmt(first.hours[0]);
-  if (doctors[0]) { $('#hero-doc').textContent = doctors[0].name; $('#hero-doc-ini').textContent = initials(doctors[0].name); $('#hero-doc-time').textContent = doctors[0].days + ' · ' + doctors[0].time.split(',')[0]; }
+  $('#hero-store').textContent = first.clinic && first.clinic.name ? first.clinic.name : SITE.name;
+  $('#hero-store-dot').hidden = !isOpen(first);
+  $('#hero-store-status').textContent = !first.hours ? first.name : isOpen(first) ? 'Open now' : 'Opens ' + fmt(first.hours[0]);
+  if (doctors[0]) { $('#hero-doc').textContent = doctors[0].name; $('#hero-doc-ini').textContent = initials(doctors[0].name); $('#hero-doc-time').textContent = (doctors[0].days || 'Evening') + ' · ' + doctors[0].time.split(',')[0]; }
 
   // Footer: every store with its number
   $('#foot-stores').innerHTML = STORES.map((s) => `<a href="${tel(s.phone)}"><span>${esc(s.name)}${s.clinic ? ' ✚' : ''}</span><span>${esc(s.phone)}</span></a>`).join('');
@@ -805,7 +821,7 @@ footer{background:var(--deep);color:#B9DDD3;font-size:14.5px}
   const fillDoctors = (pick) => {
     const s = STORES.find((x) => x.id === fStore.value);
     const docs = s && s.clinic ? s.clinic.doctors : [];
-    fDoctor.innerHTML = docs.length ? docs.map((d) => `<option>${esc(d.name)} — ${esc(d.speciality)} (${esc(d.days)}, ${esc(d.time)})</option>`).join('') : '<option value="">Choose a store first</option>';
+    fDoctor.innerHTML = docs.length ? docs.map((d) => `<option>${esc(d.name)} — ${esc(d.speciality)} (${esc(when(d))})</option>`).join('') : '<option value="">Choose a store first</option>';
     if (pick) { const o = [...fDoctor.options].find((x) => x.text.startsWith(pick)); if (o) fDoctor.value = o.value; }
   };
   const updateCall = () => {
