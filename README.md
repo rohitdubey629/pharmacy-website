@@ -1,4 +1,4 @@
-# Sanjeevani Medical & Clinic — website
+# Rekha Medical Store & Rekha Health Care Centre — website
 
 A single-page static website for a chain of medical stores, most of them with a doctor's clinic.
 No build step and no server: `index.html` is the page, `stores.js` holds every store.
@@ -15,9 +15,13 @@ To **add a store**, copy one `{ … }` block, change it and save. To **remove** 
 The store cards, the "With clinic / Open now / Home delivery" filters, the doctors list, the booking
 form, the footer numbers and the counts at the top all update by themselves.
 
-- Hours: `hours: ['08:00', '23:00']` (24-hour clock), or `hours: '24x7'`. The "Open now" badge uses
-  the visitor's clock.
+- Hours: `hours: ['08:00', '23:00']` (24-hour clock), or `hours: '24x7'`, or `hours: null` when the
+  timings are not known yet (the card then says "Call for timings"). The "Open now" badge uses the
+  visitor's clock. Filters that match no store are hidden.
 - WhatsApp numbers: country code + number, digits only, e.g. `'919000000001'`.
+- Photos: put the shop photo in the `images` folder (JPG, about 1000 px wide is enough) and write its
+  path in the store's block, e.g. `photo: 'images/nibi-kala.jpg'`. With `photo: ''` the card shows a
+  signboard-style picture with the store's Hindi name (`areaHi`) instead.
 
 ## How the contact works
 
